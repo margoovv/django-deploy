@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    restart: always
+    environment:
+      - DJANGO_DEBUG=1
+    volumes:
+      - ./mysite/database:/app/database

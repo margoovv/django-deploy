@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "mysite"
+version = "0.1.0"
+description = "Django shop project"
+authors = ["Student <student@example.com>"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+django = "^5.0"
+pillow = "*"
+djangorestframework = "^3.15"
+django-filter = "^24.0"
+django-debug-toolbar = "*"
+gunicorn = "^22.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

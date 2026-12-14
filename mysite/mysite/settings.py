@@ -176,3 +176,4 @@ DEBUG = os.getenv("DJANGO_DEBUG", "0") == "1"
 ALLOWED_HOSTS = ["*"]
 CSRF_TRUSTED_ORIGINS = ["https://*.lhr.life", "https://*.app.lhr.life"]
 CSRF_TRUSTED_ORIGINS = ["https://*.trycloudflare.com"]
+CSRF_TRUSTED_ORIGINS = ["https://*.trycloudflare.com"]
